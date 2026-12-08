@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote name="clo" fetch="https://git.codelinaro.org" review="codelinaro.org"/>
+  <remote name="cmf" fetch="https://code.rdkcentral.com/r/" review="https://code.rdkcentral.com/r/"/>
+  <remote name="github" fetch="https://github.com"/>
+  <remote name="openembedded" fetch="https://git.openembedded.org"/>
+  <remote name="yocto" fetch="http://git.yoctoproject.org/git"/>
+
+  <default remote="cmf" revision="rdkb-2025q4-kirkstone" sync-j="2"/>
+
+  <project name="clo/qsdk/oss/boot/u-boot" path="BUILD/boot/u-boot" remote="clo" revision="2450c5cf9a228aabc43bc06db24e996d16aa8c7d" upstream="refs/heads/win_qsdk.common.1.0.r42" dest-branch="refs/heads/win_qsdk.common.1.0.r42"/>
+  <project name="clo/qsdk/oss/boot/u-boot-2025" path="BUILD/boot/u-boot-2025" remote="clo" revision="0851cc5d479fdedfc8bdc3fdec91bf0e65c1b292" upstream="refs/heads/win_qsdk.common.1.0.r42" dest-branch="refs/heads/win_qsdk.common.1.0.r42"/>
+  <project name="clo/qsdk/oss/boot/uboot-ipq-files" path="BUILD/boot/files" remote="clo" revision="cca9a9450f22e10221ce65e3e4ea91e99aba03cd" upstream="refs/heads/win_qsdk.common.1.0.r42" dest-branch="refs/heads/win_qsdk.common.1.0.r42"/>
+  <project name="clo/qsdk/oss/boot/uboot-ipq-patches" path="BUILD/boot/patches" remote="clo" revision="50f893b5e5a3d01b20a475174eb929961eaf3909" upstream="refs/heads/win_qsdk.common.1.0.r42" dest-branch="refs/heads/win_qsdk.common.1.0.r42"/>
+  <project name="clo/qsdk/oss/kernel/linux-ipq-6.6" path="BUILD/kernel" remote="clo" revision="16f31b0750888769b5418c1f32f2cd385b09972d" upstream="refs/heads/win_qsdk.common.1.0.r42" dest-branch="refs/heads/win_qsdk.common.1.0.r42"/>
+  <project name="clo/qsdk/oss/kernel/linux-ipq-files" path="BUILD/files-6.6" remote="clo" revision="e313f14614d5be6f7ee23251b45cb8944f11a03d" upstream="refs/heads/win_qsdk.common.1.0.r42" dest-branch="refs/heads/win_qsdk.common.1.0.r42"/>
+  <project name="clo/qsdk/oss/lklm/emesh-sp" path="BUILD/opensource/qca-emesh-sp" remote="clo" revision="df14b1c189ff3e4ca199083bdeaf02ebc21cd1df" upstream="refs/heads/win_qsdk.common.1.0.r42" dest-branch="refs/heads/win_qsdk.common.1.0.r42"/>
+  <project name="clo/qsdk/oss/lklm/nss-ae-clients" path="BUILD/opensource/qca-nss-ae-clients" remote="clo" revision="b95945692ac4a4126489433f704deea3f6ae1960" upstream="refs/heads/win_qsdk.common.1.0.r42" dest-branch="refs/heads/win_qsdk.common.1.0.r42"/>
+  <project name="clo/qsdk/oss/lklm/nss-cfi" path="BUILD/opensource/qca-nss-cfi" remote="clo" revision="3211d1d4d44aa58e23503881eda1a99aade41403" upstream="refs/heads/win_qsdk.common.1.0.r42" dest-branch="refs/heads/win_qsdk.common.1.0.r42"/>
+  <project name="clo/qsdk/oss/lklm/nss-crypto" path="BUILD/opensource/qca-nss-crypto" remote="clo" revision="1d5e0381254dcc4dc06ee823977f7f2d81fec981" upstream="refs/heads/win_qsdk.common.1.0.r42" dest-branch="refs/heads/win_qsdk.common.1.0.r42"/>
+  <project name="clo/qsdk/oss/lklm/nss-dp" path="BUILD/opensource/qca-nss-dp" remote="clo" revision="22555a9fce967f21f4772495844a5c2e0d501a95" upstream="refs/heads/win_qsdk.common.1.0.r42" dest-branch="refs/heads/win_qsdk.common.1.0.r42"/>
+  <project name="clo/qsdk/oss/lklm/nss-drv" path="BUILD/opensource/qca-nss-drv" remote="clo" revision="d7ef98b1d3d31346981d3a1abff5152a206374af" upstream="refs/heads/win_qsdk.common.1.0.r42" dest-branch="refs/heads/win_qsdk.common.1.0.r42"/>
+  <project name="clo/qsdk/oss/lklm/nss-dscpstats" path="BUILD/opensource/qca-nss-dscpstats" remote="clo" revision="4108235ef472b081b13bf7c4d16a689ca479676b" upstream="refs/heads/win_qsdk.common.1.0.r42" dest-branch="refs/heads/win_qsdk.common.1.0.r42"/>
+  <project name="clo/qsdk/oss/lklm/nss-eip" path="BUILD/opensource/qca-nss-eip" remote="clo" revision="10a89a95f814cd325e23105f102428644f45014f" upstream="refs/heads/win_qsdk.common.1.0.r42" dest-branch="refs/heads/win_qsdk.common.1.0.r42"/>
+  <project name="clo/qsdk/oss/lklm/nss-macsec" path="BUILD/opensource/qca-nss-macsec" remote="clo" revision="f45b2bf97ebda336a81510b070237b018d27e205" upstream="refs/heads/win_qsdk.common.1.0.r42" dest-branch="refs/heads/win_qsdk.common.1.0.r42"/>
+  <project name="clo/qsdk/oss/lklm/nss-netfn" path="BUILD/opensource/qca-nss-netfn" remote="clo" revision="07fbf1beaa91902af99a0f302b6b6465e1916a4d" upstream="refs/heads/win_qsdk.common.1.0.r42" dest-branch="refs/heads/win_qsdk.common.1.0.r42"/>
+  <project name="clo/qsdk/oss/lklm/nss-nsm" path="BUILD/opensource/qca-nss-nsm" remote="clo" revision="9f54bacffad8a6fde8535977ccef700ec2a2ef0d" upstream="refs/heads/win_qsdk.common.1.0.r42" dest-branch="refs/heads/win_qsdk.common.1.0.r42"/>
+  <project name="clo/qsdk/oss/lklm/nss-plugins" path="BUILD/opensource/qca-nss-wifi-plugins" remote="clo" revision="0de0e5a9f9fd07cc7a161c33d2c97bf180370746" upstream="refs/heads/win_qsdk.common.1.0.r42" dest-branch="refs/heads/win_qsdk.common.1.0.r42"/>
+  <project name="clo/qsdk/oss/lklm/nss-ppe" path="BUILD/opensource/qca-nss-ppe" remote="clo" revision="87bb9b326dfe7ddafb2cc8bc588e74d552a2a9b5" upstream="refs/heads/win_qsdk.common.1.0.r42" dest-branch="refs/heads/win_qsdk.common.1.0.r42"/>
+  <project name="clo/qsdk/oss/lklm/nss-speedtest" path="BUILD/opensource/nss-speedtest" remote="clo" revision="1c493e197cef1a8da73653e1f0a978cc8e2cf445" upstream="refs/heads/win_qsdk.common.1.0.r42" dest-branch="refs/heads/win_qsdk.common.1.0.r42"/>
+  <project name="clo/qsdk/oss/lklm/nss-wifi-plugins" path="BUILD/opensource/qca-wifi-plugins" remote="clo" revision="85e6999b36ea5389b3204f5df1e064193d00c65a" upstream="refs/heads/win_qsdk.common.1.0.r42" dest-branch="refs/heads/win_qsdk.common.1.0.r42"/>
+  <project name="clo/qsdk/oss/lklm/qca-debug-uio" path="BUILD/opensource/qca-debug-uio" remote="clo" revision="f1ce5f361791188c9bd960f331576019b7409e5b" upstream="refs/heads/win_qsdk.common.1.0.r42" dest-branch="refs/heads/win_qsdk.common.1.0.r42"/>
+  <project name="clo/qsdk/oss/lklm/qca-mcs" path="BUILD/opensource/qca-mcs-lkm" remote="clo" revision="063a4679ed22b1610925d3809397ff82308d4d00" upstream="refs/heads/win_qsdk.common.1.0.r42" dest-branch="refs/heads/win_qsdk.common.1.0.r42"/>
+  <project name="clo/qsdk/oss/lklm/qca-mmap-telemetry" path="BUILD/opensource/qca-mmap-telemetry" remote="clo" revision="4a6fa633afa309274422bce8686f52201776e34e" upstream="refs/heads/win_qsdk.common.1.0.r42" dest-branch="refs/heads/win_qsdk.common.1.0.r42"/>
+  <project name="clo/qsdk/oss/lklm/qca-nss-ecm" path="BUILD/opensource/qca-nss-ecm" remote="clo" revision="e978478f5dba749d412e144b8f3e7b152687d893" upstream="refs/heads/win_qsdk.common.1.0.r42" dest-branch="refs/heads/win_qsdk.common.1.0.r42"/>
+  <project name="clo/qsdk/oss/lklm/qca-nss-phy" path="BUILD/opensource/qca-nss-phy" remote="clo" revision="16eec6ac35820cb67af59223e8b4c2dba7179655" upstream="refs/heads/win_qsdk.common.1.0.r42" dest-branch="refs/heads/win_qsdk.common.1.0.r42"/>
+  <project name="clo/qsdk/oss/lklm/qca-ovsmgr" path="BUILD/opensource/qca-ovsmgr" remote="clo" revision="6c1fafc4fbdc28474d2199fa2bef6e10c89d2118" upstream="refs/heads/win_qsdk.common.1.0.r42" dest-branch="refs/heads/win_qsdk.common.1.0.r42"/>
+  <project name="clo/qsdk/oss/lklm/qca-ssdk" path="BUILD/opensource/qca-ssdk" remote="clo" revision="717b74016b0c131575bcd81b9e039d3f7974b02a" upstream="refs/heads/win_qsdk.common.1.0.r42" dest-branch="refs/heads/win_qsdk.common.1.0.r42"/>
+  <project name="clo/qsdk/oss/lklm/qca-sxc" path="BUILD/opensource/qca-sxc-drv" remote="clo" revision="8c1c5f6f175b4f78a22cc074ea0e941d0380d3fb" upstream="refs/heads/win_qsdk.common.1.0.r42" dest-branch="refs/heads/win_qsdk.common.1.0.r42"/>
+  <project name="clo/qsdk/oss/lklm/shortcut-fe" path="BUILD/opensource/qca-nss-sfe" remote="clo" revision="d0a7b9ca3a4c37cb67299de10278a0f7a009d8cb" upstream="refs/heads/win_qsdk.common.1.0.r42" dest-branch="refs/heads/win_qsdk.common.1.0.r42"/>
+  <project name="clo/qsdk/oss/nss-userspace" path="BUILD/opensource/qca-nss-userspace-oss" remote="clo" revision="9584ff22544f13ad6e368175f766766a2f72f8b9" upstream="refs/heads/win_qsdk.common.1.0.r42" dest-branch="refs/heads/win_qsdk.common.1.0.r42"/>
+  <project name="clo/qsdk/oss/owrt/system/feeds/fastrpc" path="BUILD/qca/feeds/packages/multimedia" remote="clo" revision="2f35f74e22ff2b630c07316525c4955f869dcec1" upstream="refs/heads/win_qsdk.common.1.0.r42" dest-branch="refs/heads/win_qsdk.common.1.0.r42"/>
+  <project name="clo/qsdk/oss/qca-lacpd" path="BUILD/opensource/qca-lacpd" remote="clo" revision="69b9574a457cdeeadee7c081c3ce053a7c898d6a" upstream="refs/heads/win_qsdk.common.1.0.r42" dest-branch="refs/heads/win_qsdk.common.1.0.r42"/>
+  <project name="clo/qsdk/oss/qca/feeds/qca-rsrcmgr/driver" path="BUILD/qca/feeds/qca-rsrcmgr/qca-rsrcmgr/driver" remote="clo" revision="7e628a49b1ed31fb732430aca07d06d8ec0f409b" upstream="refs/heads/win_qsdk.common.1.0.r42" dest-branch="refs/heads/win_qsdk.common.1.0.r42"/>
+  <project name="clo/qsdk/oss/qca/src/qca-pkcs11" path="BUILD/qca/src/qca-oss-pkcs11" remote="clo" revision="f082fed5cb88b09c3a352c1d1cd11b50b92ae119" upstream="refs/heads/win_qsdk.common.1.0.r42" dest-branch="refs/heads/win_qsdk.common.1.0.r42"/>
+  <project name="clo/qsdk/oss/qca/src/qca-rsrcmgr/driver" path="BUILD/qca/src/qca-rsrcmgr/driver" remote="clo" revision="97ba4bce67ef48ded93d67c48ea6c26f7004151d" upstream="refs/heads/win_qsdk.common.1.0.r42" dest-branch="refs/heads/win_qsdk.common.1.0.r42"/>
+  <project name="clo/qsdk/oss/src/mac80211/wlan-open" path="BUILD/src/ipq/mac80211/wlan-open" remote="clo" revision="47bdb2449247ce2c0a2ec2d573577d7704dbeda8" upstream="refs/heads/win_qsdk.common.1.0.r42" dest-branch="refs/heads/win_qsdk.common.1.0.r42"/>
+  <project name="clo/qsdk/oss/src/network/services/hostapd" path="BUILD/src/ipq/qca-wifi-files/network/services/hostapd" remote="clo" revision="12a8194530a9733518c153bf2e94267eddfd121e" upstream="refs/heads/win_qsdk.common.1.0.r42" dest-branch="refs/heads/win_qsdk.common.1.0.r42"/>
+  <project name="clo/qsdk/oss/src/qca-extns/wlan-app-extns" path="BUILD/src/ipq/wlan-app-extns" remote="clo" revision="e2fdc1a2b680697f14c586731ee9efef2b2e4dbb" upstream="refs/heads/win_qsdk.common.1.0.r42" dest-branch="refs/heads/win_qsdk.common.1.0.r42"/>
+  <project name="clo/qsdk/oss/src/qca-extns/wlan-open-extns" path="BUILD/src/ipq/wlan-open-extns" remote="clo" revision="c69fefae1eb16d0434caf5fd10ff41e37836a959" upstream="refs/heads/win_qsdk.common.1.0.r42" dest-branch="refs/heads/win_qsdk.common.1.0.r42"/>
+  <project name="clo/qsdk/oss/ssdk-shell" path="BUILD/opensource/qca-ssdk-shell" remote="clo" revision="338d08ce6ad9100c9e69a7eea8d0471676b56888" upstream="refs/heads/win_qsdk.common.1.0.r42" dest-branch="refs/heads/win_qsdk.common.1.0.r42"/>
+  <project name="clo/qsdk/oss/system/feeds/control-app" path="BUILD/src/ipq/qca-wifi-files/control-app-open" remote="clo" revision="aa58d60306f0a190be6681a989a50a5eb22d3797" upstream="refs/heads/win_qsdk.common.1.0.r42" dest-branch="refs/heads/win_qsdk.common.1.0.r42"/>
+  <project name="clo/qsdk/oss/system/feeds/wlan-hostapd" path="BUILD/src/ipq/qca-wifi-files/wlan-hostapd/hostapd" remote="clo" revision="da760301968e4c2f236a6abb1dac97fef6871106" upstream="refs/heads/win_qsdk.common.1.0.r42" dest-branch="refs/heads/win_qsdk.common.1.0.r42"/>
+  <project name="clo/qsdk/oss/system/feeds/wlan-iw" path="BUILD/src/ipq/qca-wifi-files/openwrt-patches/package/network/utils/iw" remote="clo" revision="eda68e3028b3fe30328521e3ab4d84c85cc2efbb" upstream="refs/heads/win_qsdk.common.1.0.r42" dest-branch="refs/heads/win_qsdk.common.1.0.r42"/>
+  <project name="clo/qsdk/oss/system/feeds/wlan-open" path="BUILD/meta-ipq/recipes-wifi/wlan-open" remote="clo" revision="1ee3a4ab7c59ceaff347c4668fc6c7604a04c323" upstream="refs/heads/win_qsdk.common.1.0.r42" dest-branch="refs/heads/win_qsdk.common.1.0.r42"/>
+  <project name="clo/qsdk/oss/system/feeds/wlan/utils" path="BUILD/src/ipq/qca-wifi-files/wlan_utils" remote="clo" revision="dbff3ed98b8698745f9b26d866ed367406360e6f" upstream="refs/heads/win_qsdk.common.1.0.r42" dest-branch="refs/heads/win_qsdk.common.1.0.r42"/>
+  <project name="clo/qsdk/oss/system/openwrt/ipq-scripts" path="BUILD/ipq-scripts" remote="clo" revision="5b5a0d0a9443f51191f922617c1f5e6bd1190700" upstream="refs/heads/win_qsdk.common.1.0.r42" dest-branch="refs/heads/win_qsdk.common.1.0.r42"/>
+  <project name="clo/qsdk/oss/system/tools/meta" path="BUILD/meta-tools-oss" remote="clo" revision="f8e2ba8eeb10aa51473e15ec8495ea15b55d1118" upstream="refs/heads/win_qsdk.common.1.0.r42" dest-branch="refs/heads/win_qsdk.common.1.0.r42"/>
+  <project name="clo/qsdk/oss/system/tools_repo" path="BUILD/common/qca-ramparser" remote="clo" revision="63a772ec14cc3230739ee15ee730f1b2348fe9c0" upstream="refs/heads/win_qsdk.common.1.0.r42" dest-branch="refs/heads/win_qsdk.common.1.0.r42"/>
+  <project name="clo/qsdk/platform/vendor/qcom-opensource/wlan/fw-api" path="BUILD/qsdk/qca/src/qca-wifi/fw_hdr" remote="clo" revision="7c50a15b8f2f7f180e6ee18cfcc14c9d9f5f7d72" upstream="NHSS.RDK.14.0.r4"/>
+  <project name="clo/qsdk/wifi/qca-telemetry-agent-oss" path="BUILD/src/ipq/qca-wifi/telemetry_agent" remote="clo" revision="cea6016bcc9313056536791f1718648886b79d64" upstream="refs/heads/win_qsdk.common.1.0.r42" dest-branch="refs/heads/win_qsdk.common.1.0.r42"/>
+  <project name="clo/qsdk/wifi/qca-wifi-oss" path="BUILD/src/ipq/qca-wifi/component_dev" remote="clo" revision="ee42324119f1d389bf125e8a36c3d9c9bc6299c2" upstream="refs/heads/win_qsdk.common.1.0.r42" dest-branch="refs/heads/win_qsdk.common.1.0.r42"/>
+  <project name="clo/qyocto/oss/ipq/rdk-extender" path="BUILD/rdkb/devices/ipq/rdk-extender" remote="clo" revision="1b70dff754fa185d89dde0f66e21199d11b663b0" upstream="NHSS.RDK.14.0.r4"/>
+  <project name="clo/qyocto/oss/system/recipes/meta-ipq" path="BUILD/meta-ipq" remote="clo" revision="a44fd7db8b7454f76c2d88d3053173e7ca4d11c9" upstream="NHSS.RDK.14.0.r4"/>
+  <project name="clo/qyocto/oss/system/recipes/recipes-networking" path="BUILD/meta-ipq/recipes-networking" remote="clo" revision="42d4fd1f79f64ffa444cc75b9290f92d1d80e679" upstream="NHSS.RDK.14.0.r4"/>
+  <project name="clo/qyocto/oss/system/recipes/recipes-nss" path="BUILD/meta-ipq/recipes-nss" remote="clo" revision="986f7d17ae2aa7f9a806862cb87cfd3b5ce0c97e" upstream="NHSS.RDK.14.0.r4"/>
+  <project name="clo/qyocto/oss/system/recipes/recipes-packages" path="BUILD/meta-ipq/recipes-packages" remote="clo" revision="03e90690de3fb8f1039f75e8158912158b3766eb" upstream="NHSS.RDK.14.0.r4"/>
+  <project name="clo/qyocto/oss/system/recipes/recipes-ssdk" path="BUILD/meta-ipq/recipes-ssdk" remote="clo" revision="aa3d8d69bf4d47163d17844bec9cb23a34c480d4" upstream="NHSS.RDK.14.0.r4"/>
+  <project name="clo/qyocto/oss/system/recipes/recipes-wifi" path="BUILD/meta-ipq/recipes-wifi" remote="clo" revision="df49ded1391af50aafe0f2d1fb92c91b107e7a03" upstream="NHSS.RDK.14.0.r4"/>
+  <project name="plume-design/meta-rdk-opensync" path="BUILD/meta-rdk-opensync" remote="github" revision="osync_4.4.0"/>
+  <project name="rdk/components/generic/rdk-oe/meta-cmf" path="BUILD/meta-cmf"/>
+  <project name="rdk/components/generic/rdk-oe/meta-cmf-broadband" path="BUILD/meta-cmf-broadband"/>
+  <project name="rdk/components/generic/rdk-oe/meta-cmf-mesh" path="BUILD/meta-cmf-mesh"/>
+  <project name="rdk/components/generic/rdk-oe/meta-cmf-raspberrypi" path="BUILD/meta-cmf-raspberrypi"/>
+  <project name="rdk/components/generic/rdk-oe/meta-rdk" path="BUILD/meta-rdk"/>
+  <project name="rdk/components/generic/rdk-oe/meta-rdk-broadband" path="BUILD/meta-rdk-broadband"/>
+  <project name="rdk/components/generic/rdk-oe/meta-rdk-ext" path="BUILD/meta-rdk-ext"/>
+  <project name="rdk/components/opensource/oe/bitbake" path="BUILD/openembedded-core/bitbake"/>
+  <project name="rdk/components/opensource/oe/meta-clang" path="BUILD/meta-clang"/>
+  <project name="rdk/components/opensource/oe/meta-gplv2" path="BUILD/meta-gplv2"/>
+  <project name="rdk/components/opensource/oe/meta-jz-mips" path="BUILD/meta-jz-mips"/>
+  <project name="rdk/components/opensource/oe/meta-openembedded" path="BUILD/meta-openembedded"/>
+  <project name="rdk/components/opensource/oe/meta-raspberrypi" path="BUILD/meta-raspberrypi"/>
+  <project name="rdk/components/opensource/oe/meta-rtlwifi" path="BUILD/meta-rtlwifi"/>
+  <project name="rdk/components/opensource/oe/meta-virtualization" path="BUILD/meta-virtualization"/>
+  <project name="rdk/components/opensource/oe/openembedded-core" path="BUILD/openembedded-core"/>
+  <project name="rdkb/docs" path="BUILD/rdkb/docs"/>
+  <project name="rdkcentral/meta-rdk-wan" path="BUILD/meta-rdk-wan" remote="github"/>
+</manifest>
