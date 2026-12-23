@@ -86,4 +86,8 @@
   <project name="rdk/components/opensource/oe/openembedded-core" path="BUILD/openembedded-core"/>
   <project name="rdkb/docs" path="BUILD/rdkb/docs"/>
   <project name="rdkcentral/meta-rdk-wan" path="BUILD/meta-rdk-wan" remote="github"/>
+  <project name="rdkcentral/meta-rdk-qcom" path=".cache/meta-cmf-ipq" remote="github" upstream="develop" revision="8839f2ab4f1b747831f465cc0869b47aece41c4a">
+    <sparse-path path="meta-cmf-ipq" />
+    <linkfile src="meta-cmf-ipq" dest="BUILD/meta-cmf-ipq" />
+  </project>
 </manifest>
